@@ -1,12 +1,10 @@
 import 'dotenv/config';
 import express from 'express';
-import Groq from 'groq-sdk';
 import multer from 'multer';
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
 
 const upload = multer({
   storage: multer.memoryStorage(),
